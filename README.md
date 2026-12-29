@@ -28,14 +28,16 @@ Każde zadanie przechodzi ten sam schemat:
 
 | Nr | Moduł | Zadania |
 | --- | --- | --- |
-| 1 | Kompas | KR → KK, KK → KR, namiar kompasowy → rzeczywisty, poprawka kompasu z nabieżnika, deklinacja na rok bieżący |
+| 0 | Podstawy | różnica szerokości i długości, współrzędne z Δφ i Δλ, jednostki drogi, prędkości i głębokości, jednostki kąta i czasu, żegluga po równoleżniku (zboczenie nawigacyjne), żegluga po południku i równoleżniku, kurs, namiar i kąt kursowy, systemy podziału widnokręgu |
+| 1 | Kompas | KR → KK, KK → KR, namiar kompasowy → rzeczywisty, poprawka kompasu z nabieżnika, deklinacja na rok bieżący, kurs i namiar żyrokompasowy, poprawka żyrokompasu |
 | 2 | Zliczenie i prąd | zliczenie rachunkowe, dryf i prąd (droga nad dnem), kurs do sterowania na prądzie, prąd z dwóch pozycji |
 | 3 | Pozycja obserwowana | dwa namiary, namiar i odległość, dwie odległości, namiar podwójny |
 | 4 | Pływy | wysokość pływu o godzinie, godzina dla wysokości, port wtórny, okno pływowe |
 | 5 | Loksodroma i ortodroma | loksodroma, ortodroma, wierzchołek ortodromy, punkty pośrednie |
 | 6 | Planowanie podróży | odcinki trasy i punkt rozpoczęcia zwrotu, UKC z osiadaniem, korytarz XTD, monitorowanie odcinka |
+| 7 | Dewiacja i kompensacja | dewiacja z porównania z żyrokompasem, dewiacja z namiarów na odległy obiekt, współczynniki A–E, krzywa i tabela dewiacji, kompensacja, zmiana szerokości magnetycznej |
 
-Moduły są ułożone w kolejności nauki. Każdy ma własny kolor i własną stronę teorii oraz ograniczeń.
+Moduły są ułożone w kolejności nauki. Moduł 7 rozwija moduł 1 i można go przerobić zaraz po nim. Każdy ma własny kolor i własną stronę teorii oraz ograniczeń.
 
 ## Jak rozwiązywać zadania
 
@@ -62,7 +64,7 @@ Przecinek i kropka dziesiętna są traktowane tak samo.
 
 ### Mapa przy zadaniu
 
-W modułach 2–6 obok danych jest mapa albo wykres. Przed sprawdzeniem pokazuje dane, po sprawdzeniu Twój wynik (pomarańczowy), a po kliknięciu **Pokaż rozwiązanie** także wynik wzorcowy (zielony, przerywany). W module Pływy jest to krzywa pływu, w module Loksodroma i ortodroma szkic na siatce Merkatora.
+W większości zadań modułów 0 i 2–7 obok danych jest mapa albo wykres. Przed sprawdzeniem pokazuje dane, po sprawdzeniu Twój wynik (pomarańczowy), a po kliknięciu **Pokaż rozwiązanie** także wynik wzorcowy (zielony, przerywany). W module Pływy jest to krzywa pływu, w module Loksodroma i ortodroma szkic na siatce Merkatora.
 
 ## Dla prowadzącego
 
@@ -90,6 +92,8 @@ Wzory zostały sprawdzone niezależnymi metodami: ortodroma wzorem haversine, lo
 ## Przyjęte umowy i uproszczenia
 
 - Poprawki wschodnie (E) są dodatnie, zachodnie (W) ujemne. Tablica dewiacji jest według kursu kompasowego KK, co 15°.
+- **Żyrokompas:** dewiację szybkościową liczy się ze wzoru przybliżonego, δV = −57,3° · V · cos KR / (902,5 · cos φ).
+- **Dewiacja:** δ = A + B sin KK + C cos KK + D sin 2KK + E cos 2KK. Progi w pytaniach decyzyjnych są przyjęte na potrzeby zadań.
 - Prąd podaje się w kierunku, w którym płynie, wiatr – z kierunku, z którego wieje. Wiatr z lewej burty znosi statek w prawo.
 - **Pływy:** porty i przewidywania są fikcyjne. Krzywa pływu między wodami jest cosinusowa, tablice podają czas UTC, a różnice portu wtórnego są stałe (bez interpolacji między syzygium a kwadraturą).
 - **Loksodroma i ortodroma:** Ziemia jest traktowana jako kula, 1′ łuku koła wielkiego = 1 Mm.

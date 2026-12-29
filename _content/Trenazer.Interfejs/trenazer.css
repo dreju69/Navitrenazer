@@ -34,12 +34,14 @@
     --pismo-waskie: "Fira Sans Condensed", "Fira Sans", system-ui, sans-serif;
 }
 
+.motyw-0 { --akcent-jasny: #f6e7ee; --akcent-sredni: #e2bccd; --akcent-ciemny: #874263; }  /* Podstawy: wrzos */
 .motyw-1 { --akcent-jasny: #f7e6e3; --akcent-sredni: #e8bcb5; --akcent-ciemny: #9a4a42; }  /* Kompas: koral */
 .motyw-2 { --akcent-jasny: #e1f1ed; --akcent-sredni: #a9d6cb; --akcent-ciemny: #2c6c62; }  /* Zliczenie: morska zieleń */
 .motyw-3 { --akcent-jasny: #ebe8f6; --akcent-sredni: #c6bee5; --akcent-ciemny: #54488c; }  /* Pozycja: lawenda */
 .motyw-4 { --akcent-jasny: #e2ecf7; --akcent-sredni: #afc9e7; --akcent-ciemny: #2b5a8c; }  /* Pływy: błękit */
 .motyw-5 { --akcent-jasny: #f5eddb; --akcent-sredni: #dfca9c; --akcent-ciemny: #76591c; }  /* Ortodroma: piasek */
 .motyw-6 { --akcent-jasny: #e7efdf; --akcent-sredni: #bdd3ab; --akcent-ciemny: #476935; }  /* Planowanie: szałwia */
+.motyw-7 { --akcent-jasny: #f8eadd; --akcent-sredni: #eac5a4; --akcent-ciemny: #8a5024; }  /* Dewiacja: miedź */
 
 /* ---------- Podstawy ---------- */
 
@@ -383,6 +385,8 @@ select.pole { width: 10rem; }
 .wyniki th { background: var(--akcent-jasny); color: var(--atrament); font-weight: 600; font-family: var(--pismo-waskie); font-size: 0.98rem; }
 .wyniki small { color: var(--szary); }
 
+.rysunek-maly { max-width: 26rem; }
+
 /* ---------- Mapa do zadania ---------- */
 
 .mapa { width: 100%; height: auto; border: 1px solid var(--linia); border-radius: var(--promien); margin-top: 0.9rem; background: #f8fbfc; }
@@ -426,6 +430,7 @@ select.pole { width: 10rem; }
 }
 
 @media (max-width: 600px) {
+    .wyniki { display: block; overflow-x: auto; }
     .tresc { padding: 1rem 0.9rem 3rem; }
     .naglowek { padding: 0.5rem 0.9rem; }
     .znak { font-size: 1rem; gap: 0.45rem; white-space: nowrap; }
