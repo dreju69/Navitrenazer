@@ -36,8 +36,11 @@ Każde zadanie przechodzi ten sam schemat:
 | 5 | Loksodroma i ortodroma | loksodroma, ortodroma, wierzchołek ortodromy, punkty pośrednie |
 | 6 | Planowanie podróży | odcinki trasy i punkt rozpoczęcia zwrotu, UKC z osiadaniem, korytarz XTD, monitorowanie odcinka |
 | 7 | Dewiacja i kompensacja | dewiacja z porównania z żyrokompasem, dewiacja z namiarów na odległy obiekt, współczynniki A–E, krzywa i tabela dewiacji, kompensacja, zmiana szerokości magnetycznej |
+| 8 | Oznakowanie IALA | znaki boczne w regionach A i B, znaki kardynalne, rozpoznanie znaku w nocy i w dzień, dobór znaku do niebezpieczeństwa |
+| 9 | Światła i zasięgi | charakterystyka światła, pozycja w spisie świateł, sygnał mgłowy, widnokrąg i zasięg widoczności obiektu, zasięg geograficzny, nominalny i świetlny, godzina pojawienia się światła |
+| 10 | Światła na mapie i sektory | opis światła na mapie, znak na mapie a znak na wodzie, odczyt i nanoszenie sektorów, światło kierunkowe, nabieżnik |
 
-Moduły są ułożone w kolejności nauki. Moduł 7 rozwija moduł 1 i można go przerobić zaraz po nim. Każdy ma własny kolor i własną stronę teorii oraz ograniczeń.
+Moduły są na dwóch stronach wyboru: 0–5 i 6–10. Są ułożone w kolejności nauki. Moduł 7 rozwija moduł 1 i można go przerobić zaraz po nim, a moduły 8–10 najlepiej robić razem. Każdy ma własny kolor i własną stronę teorii oraz ograniczeń.
 
 ## Jak rozwiązywać zadania
 
@@ -58,13 +61,14 @@ Moduły są ułożone w kolejności nauki. Moduł 7 rozwija moduł 1 i można go
 | Poprawka ze znakiem (E +, W −) | `-2,5`, `2,5 W`, `6°30'E` |
 | Szerokość, długość | `54°12,3'N`, `54 12,3 N`, `014°20,5'E` |
 | Godzina | `14:35` lub `1435` |
+| Rozpoznanie znaku, światła, sektora | lista odpowiedzi |
 | Decyzja | lista: tak / nie |
 
 Przecinek i kropka dziesiętna są traktowane tak samo.
 
 ### Mapa przy zadaniu
 
-W większości zadań modułów 0 i 2–7 obok danych jest mapa albo wykres. Przed sprawdzeniem pokazuje dane, po sprawdzeniu Twój wynik (pomarańczowy), a po kliknięciu **Pokaż rozwiązanie** także wynik wzorcowy (zielony, przerywany). W module Pływy jest to krzywa pływu, w module Loksodroma i ortodroma szkic na siatce Merkatora.
+W większości zadań modułów 0, 2–7, 9 i 10 obok danych jest mapa albo wykres. Przed sprawdzeniem pokazuje dane, po sprawdzeniu Twój wynik (pomarańczowy), a po kliknięciu **Pokaż rozwiązanie** także wynik wzorcowy (zielony, przerywany). W modułach 8–10 widać też znak w dzień, symbol z mapy albo migające światło z wykresem w czasie. W module Pływy jest to krzywa pływu, w module Loksodroma i ortodroma szkic na siatce Merkatora.
 
 ## Dla prowadzącego
 
@@ -97,6 +101,9 @@ Wzory zostały sprawdzone niezależnymi metodami: ortodroma wzorem haversine, lo
 - Prąd podaje się w kierunku, w którym płynie, wiatr – z kierunku, z którego wieje. Wiatr z lewej burty znosi statek w prawo.
 - **Pływy:** porty i przewidywania są fikcyjne. Krzywa pływu między wodami jest cosinusowa, tablice podają czas UTC, a różnice portu wtórnego są stałe (bez interpolacji między syzygium a kwadraturą).
 - **Loksodroma i ortodroma:** Ziemia jest traktowana jako kula, 1′ łuku koła wielkiego = 1 Mm.
+- **Oznakowanie:** znaki i rytmy świateł według IALA R1001. Czasy pojedynczych błysków są uproszczone, a okresy i liczby błysków zgodne z zaleceniem.
+- **Zasięgi:** d = 2,08 · √h. Zasięg świetlny liczy się z prawa Allarda według IALA E200-2. Wysokości świateł są podane nad MHWS.
+- **Spis świateł:** nazwy, numery i dane świateł są fikcyjne i nie służą do nawigacji. Granice sektorów są podane od morza.
 - **Osiadanie:** wzór Barrassa, Cb · V² / 100 na wodach otwartych, dwa razy więcej na torze ograniczonym.
 - **Monitorowanie** w module 6 korzysta z prostego modelu kinematycznego.
 

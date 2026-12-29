@@ -42,6 +42,9 @@
 .motyw-5 { --akcent-jasny: #f5eddb; --akcent-sredni: #dfca9c; --akcent-ciemny: #76591c; }  /* Ortodroma: piasek */
 .motyw-6 { --akcent-jasny: #e7efdf; --akcent-sredni: #bdd3ab; --akcent-ciemny: #476935; }  /* Planowanie: szałwia */
 .motyw-7 { --akcent-jasny: #f8eadd; --akcent-sredni: #eac5a4; --akcent-ciemny: #8a5024; }  /* Dewiacja: miedź */
+.motyw-8 { --akcent-jasny: #f4f2d2; --akcent-sredni: #d8d18a; --akcent-ciemny: #64601a; }  /* Oznakowanie: oliwka */
+.motyw-9 { --akcent-jasny: #e5e8ee; --akcent-sredni: #b6bfd0; --akcent-ciemny: #414d69; }  /* Światła: zmierzch */
+.motyw-10 { --akcent-jasny: #dff1f5; --akcent-sredni: #a2d2dd; --akcent-ciemny: #1e6475; }  /* Sektory: turkus */
 
 /* ---------- Podstawy ---------- */
 
@@ -153,7 +156,28 @@ h1:focus { outline: none; }
 .czolo-mapa .mapa-roza path { fill: #fff; stroke: var(--atrament); stroke-width: 1.4; stroke-linejoin: round; }
 .czolo-mapa .mapa-roza .roza-n { fill: #9a4a42; }
 
-.sekcja-moduly h2 { margin-top: 1rem; }
+.czolo-mapa .mapa-gwiazda { fill: var(--atrament); }
+.czolo-mapa .plawa path { stroke: var(--atrament); stroke-width: 1.2; stroke-linejoin: round; }
+.czolo-mapa .pl-r { fill: #b9564c; }
+.czolo-mapa .pl-g { fill: #4f8f6b; }
+.czolo-mapa .pl-y { fill: #e3c04a; stroke: var(--atrament); }
+.czolo-mapa .pl-b { fill: var(--atrament); stroke: var(--atrament); }
+.sektor { stroke: none; }
+.sektor.sw-w { fill: #f6e9a6; fill-opacity: 0.75; }
+.sektor.sw-r { fill: #e9a59c; fill-opacity: 0.6; }
+.sektor.sw-g { fill: #a3d3b4; fill-opacity: 0.65; }
+
+.naglowek-modulow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1.2rem; margin-top: 1rem; }
+.naglowek-modulow h2 { margin: 0; }
+.strony { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.strony a {
+    padding: 0.35rem 0.95rem; border-radius: 999px; border: 1px solid var(--linia); background: var(--karta);
+    color: var(--atrament); text-decoration: none; font-weight: 500; font-size: 0.92rem;
+}
+.strony a:hover { border-color: var(--atrament); }
+.strony a.biezaca { background: var(--atrament); border-color: var(--atrament); color: #fff; }
+.strony-dol { justify-content: flex-end; }
+
 .kafle { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
 .kafel {
     position: relative; display: flex; flex-direction: column; gap: 0.25rem;
@@ -299,6 +323,29 @@ select.pole { width: 10rem; }
 .tablica th, .tablica td { border: 1px solid var(--linia); padding: 0.12rem 0.5rem; text-align: right; }
 .tablica th { background: var(--akcent-jasny); color: var(--atrament); font-weight: 600; }
 
+.tablica.opisowa { width: 100%; }
+.tablica.opisowa th, .tablica.opisowa td { text-align: left; padding: 0.25rem 0.55rem; vertical-align: top; }
+.tablica.opisowa td:first-child { white-space: nowrap; color: var(--szary); }
+
+/* Znaki i światła przy danych */
+.obrazy { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 0.6rem 0; }
+.obrazy figure { margin: 0; flex: 1 1 11rem; min-width: 0; }
+.obrazy figure.szeroki { flex-basis: 100%; }
+.obrazy figcaption { font-family: var(--pismo-waskie); font-weight: 600; color: var(--atrament); margin-bottom: 0.3rem; }
+.znak-rys { display: block; width: 100%; max-width: 11rem; height: auto; border: 1px solid var(--linia); border-radius: var(--promien); background: #f8fbfc; }
+.znak-rys.mapowy { max-width: 17rem; }
+.znak-rys .niebo { fill: #eef4f8; }
+.znak-rys .woda { fill: #b7d2e2; }
+.znak-rys .rozblysk { fill: #b0468f; fill-opacity: 0.75; }
+.znak-rys .gwiazda { fill: #1c2329; }
+.znak-rys .litery { font: italic 500 16px var(--pismo); fill: #1c2329; }
+.znak-rys .opis-mapy { font: 500 16px var(--pismo-waskie); fill: #1c2329; }
+.swiatlo { display: flex; align-items: flex-start; gap: 0.6rem; }
+.lampa { width: 3.2rem; height: 3.2rem; flex: none; }
+.przebieg-swiatla { flex: 1; min-width: 0; height: auto; }
+.przebieg-swiatla .podzialka-s { stroke: var(--szary); stroke-width: 1.2; }
+.przebieg-swiatla .opis-s { font: 15px var(--pismo); fill: var(--szary); }
+
 .kroki { display: flex; flex-direction: column; gap: 0.55rem; margin-top: 0.8rem; }
 .krok {
     display: grid; grid-template-columns: 2.1rem 1fr auto 2rem; gap: 0.25rem 0.8rem; align-items: center;
@@ -312,6 +359,10 @@ select.pole { width: 10rem; }
 .krok-opis label { font-weight: 500; color: var(--atrament); }
 .krok-pole { display: flex; align-items: center; gap: 0.35rem; }
 .jednostka { color: var(--szary); min-width: 1.6rem; }
+.krok.z-wyborem .krok-pole { grid-column: 2 / 4; grid-row: 2; }
+.krok.z-wyborem .krok-status { grid-row: 1; grid-column: 4; }
+.krok.z-wyborem .krok-opis { grid-column: 2 / 4; }
+.pole.wybor { width: 100%; max-width: 27rem; }
 .krok-status { font-size: 1.25rem; text-align: center; font-weight: 700; }
 .krok-diagnoza, .krok-wzorzec { grid-column: 2 / 5; font-size: 0.92rem; }
 .krok-wzorzec { color: var(--szary); }
@@ -356,6 +407,16 @@ select.pole { width: 10rem; }
     font-weight: 500; color: var(--atrament);
 }
 
+/* Przegląd znaków w teorii modułu 8 */
+.przeglad-znakow { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0.8rem; margin: 0.8rem 0; padding: 0; list-style: none; }
+.przeglad-znakow li { background: var(--karta); border: 1px solid var(--linia); border-radius: var(--promien); padding: 0.7rem; font-size: 0.88rem; }
+.przeglad-znakow .znak-rys { margin: 0 auto 0.5rem; max-width: 7.5rem; border: none; }
+.przeglad-znakow strong { display: block; color: var(--atrament); font-family: var(--pismo-waskie); font-size: 1rem; line-height: 1.2; }
+.przeglad-znakow small { display: block; color: var(--szary); }
+.rytmy { width: 100%; max-width: 46rem; border-collapse: collapse; }
+.rytmy td { padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--linia); vertical-align: middle; }
+.rytmy td:first-child { width: 34%; }
+
 /* ---------- Ograniczenia, raport ---------- */
 
 .parametry {
@@ -386,6 +447,7 @@ select.pole { width: 10rem; }
 .wyniki small { color: var(--szary); }
 
 .rysunek-maly { max-width: 26rem; }
+.rysunek-sredni { max-width: 36rem; }
 
 /* ---------- Mapa do zadania ---------- */
 
@@ -431,6 +493,7 @@ select.pole { width: 10rem; }
 
 @media (max-width: 600px) {
     .wyniki { display: block; overflow-x: auto; }
+    .wzory td:first-child { white-space: normal; }
     .tresc { padding: 1rem 0.9rem 3rem; }
     .naglowek { padding: 0.5rem 0.9rem; }
     .znak { font-size: 1rem; gap: 0.45rem; white-space: nowrap; }
@@ -445,7 +508,13 @@ select.pole { width: 10rem; }
     .zadanie-akcja { display: none; }
     .krok { grid-template-columns: 1.9rem 1fr 1.8rem; }
     .krok-pole { grid-column: 2 / 3; }
-    .krok-status { grid-row: 1; grid-column: 3; }
+    .krok-status, .krok.z-wyborem .krok-status { grid-row: 1; grid-column: 3; }
+    .krok.z-wyborem .krok-opis { grid-column: 2 / 3; }
+    .krok.z-wyborem .krok-pole { grid-column: 1 / 4; }
+    .pole.wybor { max-width: none; }
+    .lampa { width: 2.4rem; height: 2.4rem; }
+    .rytmy td { display: block; width: auto; border: none; padding: 0.2rem 0; }
+    .rytmy td:first-child { width: auto; padding-top: 0.7rem; }
     .krok-diagnoza, .krok-wzorzec { grid-column: 1 / 4; }
     .pole, select.pole, .pole.kod, .pole.szerokie, .parametry .pole { width: 100%; }
     .parametry label { width: 100%; }
@@ -453,4 +522,5 @@ select.pole { width: 10rem; }
 
 @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; }
+    .lampa { display: none; }
 }
